@@ -143,3 +143,9 @@ Responsible for:
 ## 14. GitHub Repository
 
 https://github.com/rromijenat-oss/CampusBite
+
+## Live Deployment
+
+Website URL: https://campusbitee.infinityfreeapp.com
+
+The application is deployed using InfinityFree hosting.
