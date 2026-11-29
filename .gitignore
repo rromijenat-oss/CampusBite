@@ -3,3 +3,4 @@
 *.log
 .env
 config/local.php
+Archive.zip
